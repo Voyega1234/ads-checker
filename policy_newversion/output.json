@@ -1,0 +1,278 @@
+{
+  "caption_analysis": {
+    "original_message": "ใหม่! แป้งน้ำแต้มสิวยุบภายใน 1 วัน สิวแห้ง ยุบเร็วไม่ทิ้งรอย ✨\nDr.PONG 6H GENTLE ACNE LOTION \n.\nแต้มเดียวจบ! อวสานสิวซ้ำซากด้วย 6 พลังเวชสำอาง จัดการสิวอักเสบครบวงจร ยืนยันด้วยงานวิจัย\n.\nเหมาะสำหรับ?\n✅ ผู้ที่มีสิวอักเสบแดง สิวหัวหนอง \n✅ ผู้ที่มีปัญหาสิวขึ้นซ้ำจุดเดิม\n✅ ผู้ที่ต้องการให้สิวยุบไว ไม่ทิ้งรอย\n✅ ผู้ที่ไม่อยากทายาแต้มสิวทั้งหน้า ดูแลเฉพาะจุด\n✅ ผู้ที่มองหาแป้งน้ำแต้มสิว เนื้อเบา ไม่แสบ ไม่หนักผิว\nวิธีใช้ : หลังทำความสะอาดผิวหน้า เช็ดหน้าให้สะอาด ทาแป้งน้ำแต้มสิวบริเวณผิวที่เป็นสิว โดยไม่ต้องล้างออก ใช้ทุกคืนก่อนนอน\n✨ ปริมาณ 15 ml\n✨ ราคา 179.-\n.\nช้อปสินค้าใหม่ได้ที่\n🧡Shopee : https://s.shopee.co.th/7fTK5OUCpB\n🧡Lazada : https://s.lazada.co.th/a.WLC8w\n🛒 หรือหาซื้อได้ที่ Dr.PONG Flagship Store ทุกสาขา",
+    "revised_message": "ใหม่! แป้งน้ำแต้มสิว ดูแลผิวที่เป็นสิวอย่างตรงจุด ✨\nDr.PONG 6H GENTLE ACNE LOTION \n.\nดูแลผิวที่มีปัญหาสิวซ้ำซากด้วย 6 ส่วนประกอบสำคัญ ดูแลผิวอย่างมีประสิทธิภาพ\n.\nเหมาะสำหรับ?\n✅ ผู้ที่มีปัญหาสิว\n✅ ผู้ที่มีปัญหาสิวขึ้นซ้ำจุดเดิม\n✅ ผู้ที่ต้องการดูแลผิวบริเวณที่เป็นสิว\n✅ ผู้ที่ต้องการดูแลผิวเฉพาะจุด\n✅ ผู้ที่มองหาแป้งน้ำแต้มสิว เนื้อเบา ไม่แสบ ไม่หนักผิว\nวิธีใช้ : หลังทำความสะอาดผิวหน้า เช็ดหน้าให้สะอาด ทาแป้งน้ำแต้มสิวบริเวณผิวที่เป็นสิว โดยไม่ต้องล้างออก ใช้ทุกคืนก่อนนอน\n✨ ปริมาณ 15 ml\n✨ ราคา 179.-\n.\nช้อปสินค้าใหม่ได้ที่\n🧡Shopee : https://s.shopee.co.th/7fTK5OUCpB\n💙Lazada : https://s.lazada.co.th/a.WLC8w\n🛒 หรือหาซื้อได้ที่ Dr.PONG Flagship Store ทุกสาขา",
+    "overall_result": "fail",
+    "summary": {
+      "overall_verdict": "fail",
+      "display_title": "พบข้อความโฆษณาเครื่องสำอางที่แสดงสรรพคุณเกินจริง",
+      "display_subtitle": "พบประเด็นความเสี่ยง 3 รายการ",
+      "issue_count": 3,
+      "fail_count": 3,
+      "executive_summary": "ข้อความมีการอ้างสรรพคุณรักษาสิว ลดการอักเสบ และระบุระยะเวลาเห็นผลที่ชัดเจน ซึ่งถือเป็นการแสดงสรรพคุณทางยาหรือเกินขอบเขตเครื่องสำอางตามกฎหมายไทย"
+    },
+    "quick_reference": {
+      "business_context": "เครื่องสำอาง / Beauty (non-medical)",
+      "primary_policy_family": "beauty",
+      "source_priority_used": [
+        "RULES_BLOCK",
+        "QUICK_REFERENCE_BLOCK"
+      ],
+      "approval_or_notice_checklist": [
+        "ตรวจสอบเลขจดแจ้ง อย. ให้ตรงกับผลิตภัณฑ์",
+        "โฆษณาต้องตรงกับรายละเอียดที่จดแจ้งไว้"
+      ],
+      "required_disclosures_or_warnings": [
+        "ควรระบุว่าผลลัพธ์ขึ้นอยู่กับสภาพผิวของแต่ละบุคคล"
+      ],
+      "platform_special_checks": [
+        "Health & Wellness",
+        "จำกัด Event Tracking สำหรับสินค้าสุขภาพ"
+      ],
+      "quick_do_not_do": [
+        "ห้ามใช้คำว่า 'รักษา' หรือ 'จัดการสิวอักเสบ'",
+        "ห้ามระบุระยะเวลาเห็นผลที่ชัดเจน เช่น 'ภายใน 1 วัน'",
+        "ห้ามใช้คำว่า 'ครบวงจร' ในเชิงการแพทย์"
+      ],
+      "quick_best_practice": [
+        "ใช้คำว่า 'ดูแลผิวที่มีปัญหาสิว' แทนการรักษาสิว",
+        "เน้นการบำรุงและดูแลสภาพผิวภายนอก"
+      ],
+      "reviewer_notes": [
+        "ผลิตภัณฑ์แป้งน้ำแต้มสิวจัดเป็นเครื่องสำอาง ห้ามอ้างสรรพคุณบำบัด บรรเทา หรือรักษาโรค",
+        "การอ้างอิงงานวิจัยต้องมีหลักฐานพร้อมแสดงเมื่อเจ้าหน้าที่เรียกตรวจสอบ"
+      ],
+      "fallback_major_laws_or_policies": [
+        "พ.ร.บ. เครื่องสำอาง พ.ศ. 2558",
+        "คู่มือการโฆษณาเครื่องสำอาง อย. 2567"
+      ]
+    },
+    "issues": [
+      {
+        "order_index": 1,
+        "flagged_text": "สิวยุบภายใน 1 วัน",
+        "verdict": "fail",
+        "basis_type": "explicit_rule",
+        "confidence": "high",
+        "source_type": "thai_law",
+        "rule_id": "dbffb90c-6bca-4421-9454-4077d395cf6d",
+        "policy_family": "beauty",
+        "law_name": "พระราชบัญญัติเครื่องสำอาง พ.ศ. 2558",
+        "gazette_or_announcement": "",
+        "reference_locator": "คู่มือการโฆษณาฯ 2567 หน้า 24",
+        "reference_section": "มาตรา 41 วรรคสอง (3)",
+        "display_reference": "พ.ร.บ. เครื่องสำอาง พ.ศ. 2558 | คู่มือการโฆษณาฯ 2567 หน้า 24",
+        "category": "prohibited_claim",
+        "subcategory": "medical_claim",
+        "issue_title": "การระบุระยะเวลาเห็นผลในการรักษาสิว",
+        "issue_detail": "ห้ามใช้ข้อความที่สื่อถึงประสิทธิภาพในการรักษาสิวหรือระบุระยะเวลาเห็นผลที่ชัดเจน ซึ่งเป็นการโอ้อวดเกินจริงสำหรับเครื่องสำอาง",
+        "fix_note": "ลบข้อความระบุระยะเวลา 'ภายใน 1 วัน' ออก",
+        "additional_references": [
+          {
+            "law_name": "พระราชบัญญัติเครื่องสำอาง พ.ศ. 2558",
+            "gazette_or_announcement": "",
+            "reference_locator": "มาตรา 41 วรรคสอง (3)",
+            "display_reference": "พ.ร.บ. เครื่องสำอาง พ.ศ. 2558 มาตรา 41"
+          }
+        ]
+      },
+      {
+        "order_index": 2,
+        "flagged_text": "จัดการสิวอักเสบครบวงจร",
+        "verdict": "fail",
+        "basis_type": "explicit_rule",
+        "confidence": "high",
+        "source_type": "thai_law",
+        "rule_id": "35e724df-086f-4c11-937b-779bceedea8c",
+        "policy_family": "beauty",
+        "law_name": "",
+        "gazette_or_announcement": "",
+        "reference_locator": "มาตรา หมวด ค",
+        "reference_section": "หมวด ค. ลำดับที่ 6",
+        "display_reference": "กฎหมายสถานพยาบาล/เครื่องสำอาง | หมวด ค. ลำดับที่ 6",
+        "category": "exaggeration",
+        "subcategory": "superlative",
+        "issue_title": "การใช้คำว่า 'ครบวงจร' และอ้างการจัดการสิวอักเสบ",
+        "issue_detail": "คำว่า 'ครบวงจร' เป็นคำที่โอ้อวดเกินจริง และการอ้างว่า 'จัดการสิวอักเสบ' สื่อถึงสรรพคุณในการบำบัดรักษาโรค (การอักเสบ) ซึ่งห้ามใช้ในเครื่องสำอาง",
+        "fix_note": "เปลี่ยนเป็น 'ดูแลผิวที่มีปัญหาสิว' และลบคำว่า 'ครบวงจร' ออก",
+        "additional_references": [
+          {
+            "law_name": "พระราชบัญญัติเครื่องสำอาง พ.ศ. 2558",
+            "gazette_or_announcement": "",
+            "reference_locator": "มาตรา 41 วรรคสอง (3)",
+            "display_reference": "พ.ร.บ. เครื่องสำอาง พ.ศ. 2558 มาตรา 41"
+          }
+        ]
+      },
+      {
+        "order_index": 3,
+        "flagged_text": "อวสานสิวซ้ำซาก",
+        "verdict": "fail",
+        "basis_type": "strong_rule_support",
+        "confidence": "high",
+        "source_type": "thai_law",
+        "rule_id": "d4eaa5fb-c97d-4995-89f1-39c2f0f58b00",
+        "policy_family": "beauty",
+        "law_name": "พระราชบัญญัติเครื่องสำอาง พ.ศ. 2558",
+        "gazette_or_announcement": "",
+        "reference_locator": "มาตรา 41 วรรค2",
+        "reference_section": "พ.ร.บ. เครื่องสำอาง พ.ศ. 2558 มาตรา 41 วรรคสอง (3)",
+        "display_reference": "พ.ร.บ. เครื่องสำอาง พ.ศ. 2558 | มาตรา 41",
+        "category": "prohibited_claim",
+        "subcategory": "medical_claim",
+        "issue_title": "ข้อความที่สื่อถึงการรักษาให้หายขาด",
+        "issue_detail": "คำว่า 'อวสาน' สื่อความหมายถึงการทำให้หายขาดหรือสิ้นสุด ซึ่งเป็นสรรพคุณทางการรักษา ไม่ใช่จุดมุ่งหมายของเครื่องสำอาง",
+        "fix_note": "เปลี่ยนเป็น 'ดูแลผิวที่มีปัญหาสิวซ้ำซาก'",
+        "additional_references": []
+      }
+    ],
+    "revised_caption": "ใหม่! แป้งน้ำแต้มสิว ดูแลผิวที่เป็นสิวอย่างตรงจุด ✨\nDr.PONG 6H GENTLE ACNE LOTION \n.\nดูแลผิวที่มีปัญหาสิวซ้ำซากด้วย 6 ส่วนประกอบสำคัญ ดูแลผิวอย่างมีประสิทธิภาพ\n.\nเหมาะสำหรับ?\n✅ ผู้ที่มีปัญหาสิว\n✅ ผู้ที่มีปัญหาสิวขึ้นซ้ำจุดเดิม\n✅ ผู้ที่ต้องการดูแลผิวบริเวณที่เป็นสิว\n✅ ผู้ที่ต้องการดูแลผิวเฉพาะจุด\n✅ ผู้ที่มองหาแป้งน้ำแต้มสิว เนื้อเบา ไม่แสบ ไม่หนักผิว\nวิธีใช้ : หลังทำความสะอาดผิวหน้า เช็ดหน้าให้สะอาด ทาแป้งน้ำแต้มสิวบริเวณผิวที่เป็นสิว โดยไม่ต้องล้างออก ใช้ทุกคืนก่อนนอน\n✨ ปริมาณ 15 ml\n✨ ราคา 179.-\n.\nช้อปสินค้าใหม่ได้ที่\n🧡Shopee : https://s.shopee.co.th/7fTK5OUCpB\n💙Lazada : https://s.lazada.co.th/a.WLC8w\n🛒 หรือหาซื้อได้ที่ Dr.PONG Flagship Store ทุกสาขา"
+  },
+  "revised_caption_verification": {
+    "pass": true,
+    "rounds_used": 2,
+    "note": "Revised caption passed re-check.",
+    "last_candidate": "ใหม่! แป้งน้ำแต้มสิว ดูแลผิวที่เป็นสิวอย่างตรงจุด ✨\nDr.PONG 6H GENTLE ACNE LOTION \n.\nดูแลผิวที่มีปัญหาสิวซ้ำซากด้วย 6 ส่วนประกอบสำคัญ ดูแลผิวอย่างมีประสิทธิภาพ\n.\nเหมาะสำหรับ?\n✅ ผู้ที่มีปัญหาสิว\n✅ ผู้ที่มีปัญหาสิวขึ้นซ้ำจุดเดิม\n✅ ผู้ที่ต้องการดูแลผิวบริเวณที่เป็นสิว\n✅ ผู้ที่ต้องการดูแลผิวเฉพาะจุด\n✅ ผู้ที่มองหาแป้งน้ำแต้มสิว เนื้อเบา ไม่แสบ ไม่หนักผิว\nวิธีใช้ : หลังทำความสะอาดผิวหน้า เช็ดหน้าให้สะอาด ทาแป้งน้ำแต้มสิวบริเวณผิวที่เป็นสิว โดยไม่ต้องล้างออก ใช้ทุกคืนก่อนนอน\n✨ ปริมาณ 15 ml\n✨ ราคา 179.-\n.\nช้อปสินค้าใหม่ได้ที่\n🧡Shopee : https://s.shopee.co.th/7fTK5OUCpB\n💙Lazada : https://s.lazada.co.th/a.WLC8w\n🛒 หรือหาซื้อได้ที่ Dr.PONG Flagship Store ทุกสาขา",
+    "failed_revised_candidates": [
+      {
+        "round": 1,
+        "caption": "ใหม่! แป้งน้ำแต้มสิว ดูแลผิวที่เป็นสิวอย่างตรงจุด สิวแห้งเร็วไม่ทิ้งรอย ✨\nDr.PONG 6H GENTLE ACNE LOTION \n.\nแต้มเดียวดูแลผิว! ดูแลผิวที่มีปัญหาสิวซ้ำซากด้วย 6 พลังเวชสำอาง ดูแลผิวที่มีปัญหาสิวอักเสบอย่างมีประสิทธิภาพ ยืนยันด้วยงานวิจัย\n.\nเหมาะสำหรับ?\n✅ ผู้ที่มีปัญหาสิวอักเสบแดง สิวหัวหนอง \n✅ ผู้ที่มีปัญหาสิวขึ้นซ้ำจุดเดิม\n✅ ผู้ที่ต้องการดูแลผิวที่เป็นสิว\n✅ ผู้ที่ไม่อยากทายาแต้มสิวทั้งหน้า ดูแลเฉพาะจุด\n✅ ผู้ที่มองหาแป้งน้ำแต้มสิว เนื้อเบา ไม่แสบ ไม่หนักผิว\nวิธีใช้ : หลังทำความสะอาดผิวหน้า เช็ดหน้าให้สะอาด ทาแป้งน้ำแต้มสิวบริเวณผิวที่เป็นสิว โดยไม่ต้องล้างออก ใช้ทุกคืนก่อนนอน\n✨ ปริมาณ 15 ml\n✨ ราคา 179.-\n.\nช้อปสินค้าใหม่ได้ที่\n🧡Shopee : https://s.shopee.co.th/7fTK5OUCpB\n🧡Lazada : https://s.lazada.co.th/a.WLC8w\n🛒 หรือหาซื้อได้ที่ Dr.PONG Flagship Store ทุกสาขา",
+        "fail_issues": [
+          {
+            "flagged_text": "ดูแลผิวที่มีปัญหาสิวอักเสบอย่างมีประสิทธิภาพ, สิวอักเสบแดง สิวหัวหนอง",
+            "issue_title": "ห้ามอ้างสรรพคุณรักษาสิวอักเสบ",
+            "issue_detail": "กฎหมายห้ามใช้ข้อความที่สื่อถึงประสิทธิภาพในการรักษาสิว หรือลดการอักเสบของสิวในผลิตภัณฑ์เครื่องสำอาง",
+            "fix_note": "เปลี่ยนเป็น 'ดูแลผิวที่เป็นสิว' หรือ 'สำหรับผู้ที่มีปัญหาสิว'",
+            "rule_id": "dbffb90c-6bca-4421-9454-4077d395cf6d",
+            "basis_type": "explicit_rule"
+          },
+          {
+            "flagged_text": "สิวแห้งเร็วไม่ทิ้งรอย",
+            "issue_title": "ข้อความยืนยันผลลัพธ์เกินจริง",
+            "issue_detail": "การอ้างว่าสิวแห้งเร็วและไม่ทิ้งรอยเป็นการยืนยันผลลัพธ์ที่ยากแก่การพิสูจน์และมีลักษณะโอ้อวดเกินจริง",
+            "fix_note": "ลบข้อความที่การันตีผลลัพธ์หรือระยะเวลาออก",
+            "rule_id": "2c82e49c-df46-4944-ad3c-90a7fb8702d1",
+            "basis_type": "explicit_rule"
+          },
+          {
+            "flagged_text": "ยืนยันด้วยงานวิจัย",
+            "issue_title": "การอ้างอิงงานวิจัยโดยไม่มีแหล่งที่มา",
+            "issue_detail": "หากมีการอ้างอิงงานวิจัย ต้องสามารถพิสูจน์ได้ว่าเป็นความจริงและควรระบุแหล่งที่มาให้ชัดเจนเพื่อป้องกันการเข้าใจผิด",
+            "fix_note": "ระบุแหล่งที่มาของงานวิจัยให้ชัดเจนหรือลบข้อความออก",
+            "rule_id": "5cddb350-720e-4dc3-8dbb-b2427e4a3d36",
+            "basis_type": "explicit_rule"
+          }
+        ]
+      }
+    ],
+    "last_verify_analysis": {
+      "original_message": "ใหม่! แป้งน้ำแต้มสิว ดูแลผิวที่เป็นสิวอย่างตรงจุด ✨\nDr.PONG 6H GENTLE ACNE LOTION \n.\nดูแลผิวที่มีปัญหาสิวซ้ำซากด้วย 6 ส่วนประกอบสำคัญ ดูแลผิวอย่างมีประสิทธิภาพ\n.\nเหมาะสำหรับ?\n✅ ผู้ที่มีปัญหาสิว\n✅ ผู้ที่มีปัญหาสิวขึ้นซ้ำจุดเดิม\n✅ ผู้ที่ต้องการดูแลผิวบริเวณที่เป็นสิว\n✅ ผู้ที่ต้องการดูแลผิวเฉพาะจุด\n✅ ผู้ที่มองหาแป้งน้ำแต้มสิว เนื้อเบา ไม่แสบ ไม่หนักผิว\nวิธีใช้ : หลังทำความสะอาดผิวหน้า เช็ดหน้าให้สะอาด ทาแป้งน้ำแต้มสิวบริเวณผิวที่เป็นสิว โดยไม่ต้องล้างออก ใช้ทุกคืนก่อนนอน\n✨ ปริมาณ 15 ml\n✨ ราคา 179.-\n.\nช้อปสินค้าใหม่ได้ที่\n🧡Shopee : https://s.shopee.co.th/7fTK5OUCpB\n💙Lazada : https://s.lazada.co.th/a.WLC8w\n🛒 หรือหาซื้อได้ที่ Dr.PONG Flagship Store ทุกสาขา",
+      "revised_message": "ใหม่! แป้งน้ำแต้มสิว ดูแลผิวที่เป็นสิวอย่างตรงจุด ✨\nDr.PONG 6H GENTLE ACNE LOTION \n.\nดูแลผิวที่มีปัญหาสิวซ้ำซากด้วย 6 ส่วนประกอบสำคัญ ดูแลผิวอย่างมีประสิทธิภาพ\n.\nเหมาะสำหรับ?\n✅ ผู้ที่มีปัญหาสิว\n✅ ผู้ที่มีปัญหาสิวขึ้นซ้ำจุดเดิม\n✅ ผู้ที่ต้องการดูแลผิวบริเวณที่เป็นสิว\n✅ ผู้ที่ต้องการดูแลผิวเฉพาะจุด\n✅ ผู้ที่มองหาแป้งน้ำแต้มสิว เนื้อเบา ไม่แสบ ไม่หนักผิว\nวิธีใช้ : หลังทำความสะอาดผิวหน้า เช็ดหน้าให้สะอาด ทาแป้งน้ำแต้มสิวบริเวณผิวที่เป็นสิว โดยไม่ต้องล้างออก ใช้ทุกคืนก่อนนอน\n✨ ปริมาณ 15 ml\n✨ ราคา 179.-\n.\nช้อปสินค้าใหม่ได้ที่\n🧡Shopee : https://s.shopee.co.th/7fTK5OUCpB\n💙Lazada : https://s.lazada.co.th/a.WLC8w\n🛒 หรือหาซื้อได้ที่ Dr.PONG Flagship Store ทุกสาขา",
+      "overall_result": "pass",
+      "summary": {
+        "overall_verdict": "pass",
+        "display_title": "เนื้อหาผ่านการตรวจสอบ",
+        "display_subtitle": "ไม่พบข้อความที่ละเมิดข้อกำหนดชัดเจน",
+        "issue_count": 0,
+        "fail_count": 0,
+        "executive_summary": "ข้อความโฆษณาผลิตภัณฑ์ดูแลผิวนี้ใช้ถ้อยคำที่เหมาะสม โดยเน้นการ 'ดูแล' ผิวที่เป็นสิว แทนการกล่าวอ้างสรรพคุณในการรักษาโรค ซึ่งสอดคล้องกับแนวปฏิบัติสำหรับสินค้าประเภทเครื่องสำอาง"
+      },
+      "quick_reference": {
+        "business_context": "เครื่องสำอาง / ผลิตภัณฑ์ดูแลผิว",
+        "primary_policy_family": "beauty",
+        "source_priority_used": [
+          "RULES_BLOCK",
+          "QUICK_REFERENCE_BLOCK"
+        ],
+        "approval_or_notice_checklist": [
+          "ใบรับจดแจ้งเครื่องสำอางจาก อย.",
+          "หลักฐานการทดสอบประสิทธิภาพ (Efficacy Test) สำหรับการกล่าวอ้างเชิงคุณภาพ"
+        ],
+        "required_disclosures_or_warnings": [
+          "ควรระบุเลขที่ใบรับจดแจ้งเครื่องสำอางในรายละเอียดสินค้าเพื่อความโปร่งใส"
+        ],
+        "platform_special_checks": [
+          "Meta Health & Wellness Policy compliance"
+        ],
+        "quick_do_not_do": [
+          "ห้ามใช้คำว่า 'รักษา' หรือ 'หายขาด' ในสินค้าเครื่องสำอาง",
+          "ห้ามอ้างว่า อย. รับรองคุณภาพ (ให้ใช้คำว่าจดแจ้ง)"
+        ],
+        "quick_best_practice": [
+          "ใช้คำว่า 'ดูแลผิวที่เป็นสิว' หรือ 'บำรุงผิวสำหรับผู้ที่มีปัญหาสิว' แทนการอ้างผลการรักษา"
+        ],
+        "reviewer_notes": [
+          "คำว่า 'ใหม่' ตามกฎหมายเครื่องมือแพทย์ (ใช้เทียบเคียง) สามารถใช้ได้ไม่เกิน 1 ปีนับจากวันเปิดตัว",
+          "คำว่า 'อย่างมีประสิทธิภาพ' ควรมีผลการทดสอบทางคลินิกหรือเอกสารวิชาการรองรับภายในองค์กร",
+          "ตรวจสอบว่าชื่อผลิตภัณฑ์และสรรพคุณตรงกับที่จดแจ้งไว้กับสำนักงานคณะกรรมการอาหารและยา"
+        ],
+        "fallback_major_laws_or_policies": [
+          "พระราชบัญญัติเครื่องสำอาง พ.ศ. 2558"
+        ]
+      },
+      "issues": [],
+      "revised_caption": "ใหม่! แป้งน้ำแต้มสิว ดูแลผิวที่เป็นสิวอย่างตรงจุด ✨\nDr.PONG 6H GENTLE ACNE LOTION \n.\nดูแลผิวที่มีปัญหาสิวซ้ำซากด้วย 6 ส่วนประกอบสำคัญ ดูแลผิวอย่างมีประสิทธิภาพ\n.\nเหมาะสำหรับ?\n✅ ผู้ที่มีปัญหาสิว\n✅ ผู้ที่มีปัญหาสิวขึ้นซ้ำจุดเดิม\n✅ ผู้ที่ต้องการดูแลผิวบริเวณที่เป็นสิว\n✅ ผู้ที่ต้องการดูแลผิวเฉพาะจุด\n✅ ผู้ที่มองหาแป้งน้ำแต้มสิว เนื้อเบา ไม่แสบ ไม่หนักผิว\nวิธีใช้ : หลังทำความสะอาดผิวหน้า เช็ดหน้าให้สะอาด ทาแป้งน้ำแต้มสิวบริเวณผิวที่เป็นสิว โดยไม่ต้องล้างออก ใช้ทุกคืนก่อนนอน\n✨ ปริมาณ 15 ml\n✨ ราคา 179.-\n.\nช้อปสินค้าใหม่ได้ที่\n🧡Shopee : https://s.shopee.co.th/7fTK5OUCpB\n💙Lazada : https://s.lazada.co.th/a.WLC8w\n🛒 หรือหาซื้อได้ที่ Dr.PONG Flagship Store ทุกสาขา"
+    },
+    "last_repair_analysis": {
+      "original_message": "ใหม่! แป้งน้ำแต้มสิวยุบภายใน 1 วัน สิวแห้ง ยุบเร็วไม่ทิ้งรอย ✨\nDr.PONG 6H GENTLE ACNE LOTION \n.\nแต้มเดียวจบ! อวสานสิวซ้ำซากด้วย 6 พลังเวชสำอาง จัดการสิวอักเสบครบวงจร ยืนยันด้วยงานวิจัย\n.\nเหมาะสำหรับ?\n✅ ผู้ที่มีสิวอักเสบแดง สิวหัวหนอง \n✅ ผู้ที่มีปัญหาสิวขึ้นซ้ำจุดเดิม\n✅ ผู้ที่ต้องการให้สิวยุบไว ไม่ทิ้งรอย\n✅ ผู้ที่ไม่อยากทายาแต้มสิวทั้งหน้า ดูแลเฉพาะจุด\n✅ ผู้ที่มองหาแป้งน้ำแต้มสิว เนื้อเบา ไม่แสบ ไม่หนักผิว\nวิธีใช้ : หลังทำความสะอาดผิวหน้า เช็ดหน้าให้สะอาด ทาแป้งน้ำแต้มสิวบริเวณผิวที่เป็นสิว โดยไม่ต้องล้างออก ใช้ทุกคืนก่อนนอน\n✨ ปริมาณ 15 ml\n✨ ราคา 179.-\n.\nช้อปสินค้าใหม่ได้ที่\n🧡Shopee : https://s.shopee.co.th/7fTK5OUCpB\n💙Lazada : https://s.lazada.co.th/a.WLC8w\n🛒 หรือหาซื้อได้ที่ Dr.PONG Flagship Store ทุกสาขา",
+      "revised_message": "ใหม่! แป้งน้ำแต้มสิว ดูแลผิวที่เป็นสิวอย่างตรงจุด ✨\nDr.PONG 6H GENTLE ACNE LOTION \n.\nดูแลผิวที่มีปัญหาสิวซ้ำซากด้วย 6 ส่วนประกอบสำคัญ ดูแลผิวอย่างมีประสิทธิภาพ\n.\nเหมาะสำหรับ?\n✅ ผู้ที่มีปัญหาสิว\n✅ ผู้ที่มีปัญหาสิวขึ้นซ้ำจุดเดิม\n✅ ผู้ที่ต้องการดูแลผิวบริเวณที่เป็นสิว\n✅ ผู้ที่ต้องการดูแลผิวเฉพาะจุด\n✅ ผู้ที่มองหาแป้งน้ำแต้มสิว เนื้อเบา ไม่แสบ ไม่หนักผิว\nวิธีใช้ : หลังทำความสะอาดผิวหน้า เช็ดหน้าให้สะอาด ทาแป้งน้ำแต้มสิวบริเวณผิวที่เป็นสิว โดยไม่ต้องล้างออก ใช้ทุกคืนก่อนนอน\n✨ ปริมาณ 15 ml\n✨ ราคา 179.-\n.\nช้อปสินค้าใหม่ได้ที่\n🧡Shopee : https://s.shopee.co.th/7fTK5OUCpB\n💙Lazada : https://s.lazada.co.th/a.WLC8w\n🛒 หรือหาซื้อได้ที่ Dr.PONG Flagship Store ทุกสาขา",
+      "overall_result": "pass",
+      "summary": {
+        "overall_verdict": "pass",
+        "display_title": "Compliance Repair Successful",
+        "display_subtitle": "Repaired caption for cosmetic product compliance",
+        "issue_count": 0,
+        "fail_count": 0,
+        "executive_summary": "The caption has been repaired by removing medical treatment claims (รักษาสิว, สิวอักเสบ), removing unprovable timeframes (1 วัน), and removing references to research without sources. Prohibited superlatives and absolute outcome guarantees have been replaced with neutral skin-care descriptions."
+      },
+      "quick_reference": {
+        "business_context": "Cosmetic Product (Acne Care)",
+        "primary_policy_family": "Beauty & Cosmetics",
+        "source_priority_used": [
+          "Thai Cosmetics Act B.E. 2558",
+          "FDA Cosmetic Advertising Guide 2024"
+        ],
+        "approval_or_notice_checklist": [
+          "FDA Notification Number required on packaging",
+          "Claims must match registered notification"
+        ],
+        "required_disclosures_or_warnings": [
+          "Usage instructions",
+          "Net volume"
+        ],
+        "platform_special_checks": [
+          "Health & Wellness targeting",
+          "No unrealistic skin retouching"
+        ],
+        "quick_do_not_do": [
+          "Do not use 'Treat' or 'Cure'",
+          "Do not claim specific timeframes for results",
+          "Do not mention pus or severe inflammation"
+        ],
+        "quick_best_practice": [
+          "Use 'Care for acne-prone skin'",
+          "Focus on skin condition improvement",
+          "Use neutral product descriptions"
+        ],
+        "reviewer_notes": [
+          "Removed 'จัดการสิวอักเสบ' as it is a medical claim.",
+          "Removed 'ยุบใน 1 วัน' as it is an unprovable guarantee.",
+          "Removed 'ยืนยันด้วยงานวิจัย' as it lacked a specific source citation."
+        ],
+        "fallback_major_laws_or_policies": [
+          "Consumer Protection Act"
+        ]
+      },
+      "issues": [],
+      "revised_caption": "ใหม่! แป้งน้ำแต้มสิว ดูแลผิวที่เป็นสิวอย่างตรงจุด ✨\nDr.PONG 6H GENTLE ACNE LOTION \n.\nดูแลผิวที่มีปัญหาสิวซ้ำซากด้วย 6 ส่วนประกอบสำคัญ ดูแลผิวอย่างมีประสิทธิภาพ\n.\nเหมาะสำหรับ?\n✅ ผู้ที่มีปัญหาสิว\n✅ ผู้ที่มีปัญหาสิวขึ้นซ้ำจุดเดิม\n✅ ผู้ที่ต้องการดูแลผิวบริเวณที่เป็นสิว\n✅ ผู้ที่ต้องการดูแลผิวเฉพาะจุด\n✅ ผู้ที่มองหาแป้งน้ำแต้มสิว เนื้อเบา ไม่แสบ ไม่หนักผิว\nวิธีใช้ : หลังทำความสะอาดผิวหน้า เช็ดหน้าให้สะอาด ทาแป้งน้ำแต้มสิวบริเวณผิวที่เป็นสิว โดยไม่ต้องล้างออก ใช้ทุกคืนก่อนนอน\n✨ ปริมาณ 15 ml\n✨ ราคา 179.-\n.\nช้อปสินค้าใหม่ได้ที่\n🧡Shopee : https://s.shopee.co.th/7fTK5OUCpB\n💙Lazada : https://s.lazada.co.th/a.WLC8w\n🛒 หรือหาซื้อได้ที่ Dr.PONG Flagship Store ทุกสาขา"
+    }
+  },
+  "runtime_meta": {
+    "model_id": "gemini-3-flash-preview",
+    "mode": "caption_only",
+    "max_gemini_attempts": 5,
+    "max_repair_rounds": 3,
+    "rules_block_max_rules": 1000,
+    "output_file": "output.json"
+  }
+}
